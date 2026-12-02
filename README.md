@@ -1,19 +1,110 @@
-# Maihan-Samim
-# 💫 About Me:
-🔭 I’m currently working on AI-based Intrusion Detection and Prevention System for IoT Networks<br>👯 I’m looking to collaborate on Flutter mobile apps and Cybersecurity projects<br>🤝 I’m looking for help with deep learning model optimization<br>🌱 I’m currently learning Flutter, Cybersecurity and Machine Learning<br>💬 Ask me about Flutter, Dart, Networking and Intrusion Detection<br>⚡ Fun fact: I love turning real-world problems into smart mobile & AI solutions
 
+<div align="center">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Maihan Samim) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Maihan Samim) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maihan.abc@gmail.com) 
+  <h1>Hi 👋, I'm Maihan Yaqubi</h1>
+  <h3>Network Engineer | Cybersecurity Enthusiast | Flutter Developer</h3>
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=maihanabc-art&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=maihanabc-art&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=maihanabc-art&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <p>
+    <a href="https://github.com/maihanabc-art">
+      <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+    </a>
+    <img src="https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Development-Flutter-blue?style=for-the-badge&logo=flutter" />
+  </p>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=maihanabc-art&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm a Network Engineering graduate from **Kabul Polytechnic University, Afghanistan**, passionate about cybersecurity, network infrastructure, software development, and emerging technologies.
+
+I have practical experience in IT support, network troubleshooting, and application development. I enjoy building real-world projects, solving technical challenges, and continuously learning new technologies.
+
+- 🎓 Network Engineering Graduate
+- 💼 Former IT Assistant at **Afghan General Help Coordination Office (AGHCO)**
+- 🔐 Interested in Cybersecurity, SOC Engineering, and Network Security
+- 📱 Flutter & Dart Application Developer
+- 🌐 Interested in Network Infrastructure and Administration
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and IoT Security
+- 🚀 Always learning, building, and improving.
+
+---
+
+## 🛠️ Technologies & Tools
+
+<div align="center">
+
+### Programming Languages
+<img src="https://skillicons.dev/icons?i=python,java,cpp,dart,js,php" />
+
+### Web & Mobile Development
+<img src="https://skillicons.dev/icons?i=flutter,html,css,bootstrap,react" />
+
+### Networking & Cybersecurity
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,git,github,vscode" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| 🏥 Afghan Health System | Digital healthcare platform designed to improve healthcare accessibility in Afghanistan. |
+| 🛡️ AI-Based IoT IDS/IPS | Machine learning-based intrusion detection and prevention for IoT networks. |
+| 🎵 Aurora Music Player | Flutter-based music player application. |
+| ♟️ Grand Chess | Chess application developed using Flutter. |
+| 🧮 Scientific Calculator | Scientific calculator mobile application. |
+| 🌙 Ramadan App | Mobile application designed for Ramadan-related information and utilities. |
+
+Explore more projects on my
+<a href="https://github.com/maihanabc-art">GitHub profile</a>.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=maihanabc-art&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maihanabc-art&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=maihanabc-art&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 Current Goals
+
+- Strengthening my cybersecurity and SOC engineering skills.
+- Developing advanced Flutter applications.
+- Improving network security and infrastructure knowledge.
+- Building practical cybersecurity projects.
+- Contributing to open-source software.
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/maihanabc-art">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Learn continuously. Build creatively. Secure digitally."
+
+<img src="https://komarev.com/ghpvc/?username=maihanabc-art&label=Profile%20Views&color=blueviolet&style=flat" />
+
+</div>
